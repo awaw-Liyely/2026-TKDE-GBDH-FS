@@ -14,6 +14,11 @@ This is the code for the accepted paper:
 GBDH-FS.ipynb is the main function file
 
 
+**Parameter tuning:** For GBDH-FS, we fixed $\mathrm{purity}=1.0$ and performed a grid search over $\lambda\in\{0.1,0.2,\ldots,0.9\}$ and $\mathrm{min\_samples}\in\{2,4,\ldots,20\}$.
+
+**Recommended fixed configuration:** For practical use, we recommend $\mathrm{purity}=1.0$, $\lambda=0.9$, and $\mathrm{min\_samples}=18$.
+
+
 
 Example Output on the **USPS** dataset:
 
