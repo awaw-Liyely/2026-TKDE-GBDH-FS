@@ -14,9 +14,9 @@ This is the code for the accepted paper:
 GBDH-FS.ipynb is the main function file
 
 
-**Parameter tuning:** For GBDH-FS, we fixed $\mathrm{purity}=1.0$ and performed a grid search over $\lambda\in\{0.1,0.2,\ldots,0.9\}$ and $\mathrm{min\_samples}\in\{2,4,\ldots,20\}$.
+**Parameter tuning:** For the proposed GBDH-FS, we fixed $\mathrm{purity}=1.0$ and performed a grid search over all combinations of $\lambda$ and `min_samples`. Specifically, $\lambda$ was varied from 0.1 to 0.9 in increments of 0.1, while `min_samples` was varied from 2 to 20 in increments of 2.
 
-**Recommended fixed configuration:** For practical use, we recommend $\mathrm{purity}=1.0$, $\lambda=0.9$, and $\mathrm{min\_samples}=18$.
+**Recommended fixed configuration:** To balance classification accuracy and computational efficiency, we recommend fixing $\mathrm{purity}=1.0$, $\lambda=0.9$, and `min_samples` = 18. This parameter combination is feasible and effective on most datasets.
 
 
 
